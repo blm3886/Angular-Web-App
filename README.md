@@ -1,31 +1,94 @@
-# Angular-Web-App
+<div align="center">
 
-A mobile responsive Trading web app visulization of stock related statistics.
-- The app allows user a enter the Stock symbol of any company and displays the stock related information about the company to the user.
-- The app has the following features:
-   + Allows user to Buy and Sell stocks.
-   + Allows user to keep track of latest stock prices of selected copanies by adding them to Favorites.
-   + Allows user to get information about the latest news related to the company.
-   + Gives information about the peer comapanies.
+# 📈 Stock Trading Web App
 
-- The app provides the following data visualization schemes:
-   + Allows user to visulize the stock prices over last 5 hours in the form of a graph.
-   + the app also provides an intercative chart that allows the user to visulizate stock prices over different time period.
-   + Displayes recommendation trends for buying and selling of stocks.
- 
- 
-The font end is developed using the Angular Framework, HTML5 and Bootstrap. 
-The backEnd is developed uisng Node.js
-The web app interacts with a Node.js server that fetches stock related data from FinhubAPI.
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Highcharts](https://img.shields.io/badge/Highcharts-2caffe?style=for-the-badge&logo=highcharts&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-<br><br>
- <img src="https://github.com/blm3886/Angular-Web-App/blob/main/IMG1.png" width=40% height=50%>  <img src="https://github.com/blm3886/Angular-Web-App/blob/main/IMG2.png" width=40% height=50%>  <img src="https://github.com/blm3886/Angular-Web-App/blob/main/IMG3.png" width=40% height=50%> <img src="https://github.com/blm3886/Angular-Web-App/blob/main/IMG4.png" width=40% height=50%> <img src="https://github.com/blm3886/Angular-Web-App/blob/main/IMG5.png" width=40% height=50%> <img src="https://github.com/blm3886/Angular-Web-App/blob/main/IMG6.png" width=40% height=50%> <img src="https://github.com/blm3886/Angular-Web-App/blob/main/IMG7.png" width=40% height=50%> 
- 
-Responsive layout for mobile screen size:
-<br><br><br>
-<img src="https://github.com/blm3886/Angular-Web-App/blob/main/pic1.png" width=70% height=50%> 
-<br>
-<img src="https://github.com/blm3886/Angular-Web-App/blob/main/pic2.png" width=70% height=50%> 
+**A mobile-responsive stock-trading web app** — search any company, watch live prices, buy & sell, and explore interactive charts and market data. An Angular single-page front end backed by a Node/Express proxy to the **Finnhub** financial API.
 
- 
+</div>
 
+---
+
+## 🖥️ Screenshots
+
+<p align="center">
+<img src="IMG1.png" width="32%" alt="stock details" />
+<img src="IMG2.png" width="32%" alt="interactive chart" />
+<img src="IMG3.png" width="32%" alt="recommendation trends" />
+</p>
+<p align="center">
+<img src="IMG4.png" width="32%" alt="watchlist" />
+<img src="IMG5.png" width="32%" alt="news" />
+<img src="IMG6.png" width="32%" alt="peers" />
+</p>
+
+**Responsive mobile layout:**
+
+<p align="center">
+<img src="pic1.png" width="46%" alt="mobile view" />
+<img src="pic2.png" width="46%" alt="mobile view" />
+</p>
+
+## ✨ Features
+
+- 🔎 **Search any stock** by ticker symbol and view live company + price details
+- 💰 **Buy & sell** stocks and manage a simulated portfolio
+- ⭐ **Watchlist** — add companies to Favorites and track their latest prices
+- 📰 **Latest news** for the selected company
+- 🏢 **Peer companies** discovery
+- 📉 **Price charts** — intraday plus an **interactive historical chart** across time ranges (Highcharts)
+- 📊 **Recommendation trends** — analyst buy / hold / sell signals
+- 📱 **Fully responsive** — adapts cleanly from desktop to mobile
+
+## 🏗️ Architecture
+
+```
+┌────────────────────────┐        ┌───────────────────────┐        ┌───────────────┐
+│ Angular SPA (frontend) │  HTTP  │ Node/Express (backend │  REST  │  Finnhub API  │
+│ Material · Bootstrap · │ ─────► │ proxy — axios / cors) │ ─────► │ (market data) │
+│ Highcharts             │ ◄───── │                       │ ◄───── │               │
+└────────────────────────┘        └───────────────────────┘        └───────────────┘
+```
+
+The Express server keeps the Finnhub API key server-side and forwards requests, so the browser never talks to Finnhub directly.
+
+## 🚀 Getting started
+
+**Prerequisites:** Node.js, Angular CLI (`npm i -g @angular/cli`), and a free [Finnhub API key](https://finnhub.io/).
+
+**1. Backend** (Node/Express proxy)
+```bash
+cd "Backend."
+npm install
+# add your Finnhub API key in app.js
+npm start          # node app.js
+```
+
+**2. Frontend** (Angular)
+```bash
+cd "FrontEnd_."
+npm install
+ng serve           # http://localhost:4200
+```
+
+## 🛠️ Tech stack
+
+| Layer | Tech |
+|-------|------|
+| **Frontend** | Angular · Angular Material · ng-bootstrap · Bootstrap · Angular Flex-Layout |
+| **Charts** | Highcharts (`highcharts-angular`, `highcharts-indicators`) |
+| **Backend** | Node.js · Express · Axios · CORS |
+| **Data** | Finnhub financial API |
+
+## 📚 Context
+
+A full-stack web-development project demonstrating an Angular SPA, a Node API proxy, third-party financial-data integration, and interactive data visualization.
+
+---
+
+<div align="center"><sub>Part of <a href="https://github.com/blm3886">@blm3886</a>'s project portfolio.</sub></div>
